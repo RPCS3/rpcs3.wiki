@@ -139,6 +139,7 @@ The following table contains the monthly amount of games per status in our compa
 | Jul 2026     | 2693     | 805    | 60    | 2        | 0       | 3560  |
 | Aug 2026     | 2758     | 765    | 35    | 2        | 0       | 3560  |
 | Sep 2026     | 2809     | 721    | 31    | 2        | 0       | 3563  |
+| Oct 2026     | 2848     | 687    | 22    | 0        | 0       | 3557  |
 
 _* Different regional entries for the same title under the same media were merged to count as one entry only on the list. One thread per Game ID still applies._
 
